@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.rova.game2027",
+        "sha256_cert_fingerprints": ["F4:2C:2D:D5:E4:9C:D9:0B:6B:F4:1C:33:71:73:FB:54:0F:14:E9:06:70:D8:B0:E3:06:6F:FB:9E:60:D9:F3:04"]
+      }
+    }]
